@@ -1,9 +1,9 @@
-namespace JaxESP;
+namespace CS2ExternalBoxEsp;
 
 internal sealed class Overlay : Form
 {
     private readonly Game game;
-    private readonly EventWaitHandle stopRequested = new(false, EventResetMode.AutoReset, @"Local\JaxESP.Stop");
+    private readonly EventWaitHandle stopRequested = new(false, EventResetMode.AutoReset, @"Local\CS2ExternalBoxEsp.Stop");
     private System.Threading.Timer? timer;
     private int interval = 8, queuedTick, stopping;
     private bool timerResolution;
@@ -13,7 +13,7 @@ internal sealed class Overlay : Form
     public Overlay(Game game)
     {
         this.game = game;
-        Text = "Jax ESP";
+        Text = "CS2 External Box ESP";
         FormBorderStyle = FormBorderStyle.None;
         ShowInTaskbar = false;
         BackColor = Color.FromArgb(1, 1, 1);

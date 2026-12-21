@@ -3,7 +3,7 @@ using System.Numerics;
 using System.Runtime.InteropServices;
 using Microsoft.Win32.SafeHandles;
 
-namespace JaxESP;
+namespace CS2ExternalBoxEsp;
 
 internal readonly record struct Player(Vector3 Feet, Vector3 Head);
 

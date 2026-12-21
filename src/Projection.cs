@@ -1,6 +1,6 @@
 using System.Numerics;
 
-namespace JaxESP;
+namespace CS2ExternalBoxEsp;
 
 internal static class Projection
 {

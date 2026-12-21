@@ -1,7 +1,7 @@
 using System.Runtime.InteropServices;
 using Microsoft.Win32.SafeHandles;
 
-namespace JaxESP;
+namespace CS2ExternalBoxEsp;
 
 internal static class Native
 {

@@ -1,7 +1,7 @@
 using System.Diagnostics;
 using System.Numerics;
 
-namespace JaxESP;
+namespace CS2ExternalBoxEsp;
 
 internal static class Checks
 {

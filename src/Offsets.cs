@@ -1,6 +1,6 @@
 using System.Text.Json;
 
-namespace JaxESP;
+namespace CS2ExternalBoxEsp;
 
 internal sealed record Offsets(int EntityList, int LocalPawn, int ViewMatrix, int Health, int Team,
     int Life, int SceneNode, int Origin, int ViewOffset, int PawnHandle, int EntityStride)

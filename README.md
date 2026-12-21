@@ -5,7 +5,7 @@ A small C# learning project: read player positions from CS2 and draw **white ene
 ## Run
 
 1. Use Windows x64, build the project as described below, and set CS2 to **Fullscreen Windowed** or **Windowed**.
-2. Launch `bin\JaxESP.exe` and enter a match. Keep `offsets.json` beside the executable.
+2. Launch `bin\CS2ExternalBoxEsp.exe` and enter a match. Keep `offsets.json` beside the executable.
 3. Run `Stop.cmd` to close it. Starting the executable twice does not create a second overlay.
 
 It waits silently for the game, follows the client area, and hides when the game loses focus. There are deliberately no keyboard controls.
@@ -25,10 +25,10 @@ Then build from the repository directory:
 powershell -NoProfile -ExecutionPolicy Bypass -File .\Build.ps1
 ```
 
-This creates a self-contained executable in `bin`: the person running it does not need .NET installed. The project file and executable retain their current names, `JaxESP.csproj` and `JaxESP.exe`. To build and run with the SDK instead:
+This creates a self-contained executable in `bin`: the person running it does not need .NET installed. To build and run with the SDK instead:
 
 ```powershell
-dotnet run --project .\src\JaxESP.csproj -c Release
+dotnet run --project .\src\CS2ExternalBoxEsp.csproj -c Release
 ```
 
 ## Read the code in this order

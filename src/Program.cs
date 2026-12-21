@@ -1,6 +1,6 @@
 using System.Text.Json;
 
-namespace JaxESP;
+namespace CS2ExternalBoxEsp;
 
 internal static class Program
 {
@@ -8,7 +8,7 @@ internal static class Program
     private static void Main()
     {
         ApplicationConfiguration.Initialize();
-        using var instance = new Mutex(true, @"Local\JaxESP.Overlay", out bool created);
+        using var instance = new Mutex(true, @"Local\CS2ExternalBoxEsp.Overlay", out bool created);
         if (!created) return;
         try
         {
@@ -17,7 +17,7 @@ internal static class Program
         }
         catch (Exception ex) when (ex is IOException or JsonException or UnauthorizedAccessException)
         {
-            MessageBox.Show(ex.Message, "Jax ESP", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            MessageBox.Show(ex.Message, "CS2 External Box ESP", MessageBoxButtons.OK, MessageBoxIcon.Error);
         }
     }
 }

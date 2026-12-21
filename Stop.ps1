@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Stop'
 try {
-    $stop = [System.Threading.EventWaitHandle]::OpenExisting('Local\JaxESP.Stop')
+    $stop = [System.Threading.EventWaitHandle]::OpenExisting('Local\CS2ExternalBoxEsp.Stop')
 } catch [System.Threading.WaitHandleCannotBeOpenedException] {
     return
 }

@@ -6,8 +6,8 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <RootNamespace>JaxESP</RootNamespace>
-    <StartupObject>JaxESP.Checks</StartupObject>
+    <RootNamespace>CS2ExternalBoxEsp</RootNamespace>
+    <StartupObject>CS2ExternalBoxEsp.Checks</StartupObject>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <PlatformTarget>x64</PlatformTarget>
   </PropertyGroup>

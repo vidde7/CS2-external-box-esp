@@ -103,7 +103,7 @@ While active, the process requests a one-millisecond timer resolution. It releas
 
 ## 9. Stop in ownership order
 
-`Stop.cmd` invokes `Stop.ps1`, which signals the named `Local\JaxESP.Stop` event. The UI observes that event and closes the form. It does not need a global exit key or forced process termination.
+`Stop.cmd` invokes `Stop.ps1`, which signals the named `Local\CS2ExternalBoxEsp.Stop` event. The UI observes that event and closes the form. It does not need a global exit key or forced process termination.
 
 Shutdown first prevents new callbacks, disposes the scheduler, and waits for callbacks already posting work to finish. Only then are the timer-resolution request, event, and game handle released. A callback never waits for the UI thread, so the UI can safely wait for the posting callback to finish.
 
