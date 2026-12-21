@@ -1,0 +1,7 @@
+bin/
+src/bin/
+src/obj/
+checks/bin/
+checks/obj/
+.vs/
+*.user
