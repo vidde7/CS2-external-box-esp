@@ -1,6 +1,6 @@
 # CS2 External Box ESP
 
-A small C# learning project: read player positions from CS2 and draw **white enemy boxes** in a separate Windows overlay. No HUD, labels, health bars, hotkeys, menu, or third-party packages.
+A small C# learning project: read player positions from CS2 and draw **boxes** in a separate Windows overlay.
 
 ## Run
 
