@@ -1,4 +1,4 @@
-# Jax ESP
+# CS2 External Box ESP
 
 A small C# learning project: read player positions from CS2 and draw **white enemy boxes** in a separate Windows overlay. No HUD, labels, health bars, hotkeys, menu, or third-party packages.
 
@@ -12,13 +12,20 @@ It waits silently for the game, follows the client area, and hides when the game
 
 ## Build
 
-Install the **.NET 10 SDK**, open PowerShell in this directory, and run:
+Install the **.NET 10 SDK**, open PowerShell, and clone the repository:
+
+```powershell
+git clone https://github.com/vidde7/CS2-external-box-esp.git
+cd CS2-external-box-esp
+```
+
+Then build from the repository directory:
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\Build.ps1
 ```
 
-This creates a self-contained executable in `bin`: the person running it does not need .NET installed. To build and run with the SDK instead:
+This creates a self-contained executable in `bin`: the person running it does not need .NET installed. The project file and executable retain their current names, `JaxESP.csproj` and `JaxESP.exe`. To build and run with the SDK instead:
 
 ```powershell
 dotnet run --project .\src\JaxESP.csproj -c Release
